@@ -1,0 +1,16 @@
+{
+  "name": "face-attendance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Face Attendance Android app built with Capacitor",
+  "scripts": {
+    "build": "echo Web assets are in www"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.1",
+    "@capacitor/android": "^6.2.1"
+  }
+}
